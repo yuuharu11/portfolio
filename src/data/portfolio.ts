@@ -257,7 +257,9 @@ export const publications: Publication[] = [
     authors: ['山本 湧也', '三澤 奈央子', '松井 千尋', '竹内 健'],
     venue: 'デザインガイア2026',
     venueUrl: 'https://www.ipsj.or.jp/kenkyukai/event/sldm213.html',
-    status: '発表予定',
+    date: '2026.12.02',
+    role: '主著',
+    status: '発表済み（口頭・ポスター）',
     review: '査読なし',
   },
 ];
